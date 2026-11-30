@@ -49,7 +49,7 @@ def add_channel_name(image_bytes):
 
     draw = ImageDraw.Draw(image)
 
-    # Bottom title background
+    # Bottom title bakground
     draw.rounded_rectangle(
         (35, 590, 1245, 690),
         radius=22,
